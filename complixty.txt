@@ -1,0 +1,12 @@
+Graph Algorithms:
+
+- Topological Sort => O(V + E)
+- Breadth-First Search (BFS) => O(V + E)
+- Dijkstra's Algorithm => O((V + E) * log V)
+- Bellman-Ford Algorithm => O(VE)
+- Kruskal's MST Algorithm => O(E log E)
+- Prim's MST Algorithm => O((V + E) * log V)
+
+
+
+ 
